@@ -1,0 +1,25 @@
+data:
+  train_csv: data/sample_essays.csv
+  text_column: essay
+  score_column: score
+  validation_split: 0.25
+  random_seed: 42
+
+graph:
+  window_size: 3
+  min_token_frequency: 1
+  max_vocabulary_size: 5000
+  include_self_loops: true
+
+model:
+  hidden_channels: 64
+  num_layers: 2
+  dropout: 0.2
+
+training:
+  batch_size: 4
+  epochs: 30
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  checkpoint_path: checkpoints/best_model.pt
+  device: auto
